@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebStorage с использованием HTML-таблицы</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid white;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: white;
+            font-weight: bold;
+        }
+
+        .delete-btn {
+            color: red;
+            cursor: pointer;
+            font-weight: bold;
+            padding: 5px 10px;
+        }
+
+        .delete-btn:hover {
+            background-color: white;
+        }
+
+        .empty-message {
+            text-align: center;
+            color: gray;
+            font-style: italic;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="data-form" style="margin-bottom: 20px;">
+        <input type="text" id="nameInput" placeholder="Название">
+        <input type="text" id="valueInput" placeholder="Значение">
+        <button id="addItem">Добавить запись</button>
+        <button id="clearStorage" style="margin-left: 10px;">Очистить хранилище</button>
+    </div>
+
+    <table id="data-table">
+        <thead>
+            <tr>
+                <th>Ключ</th>
+                <th>Значение</th>
+                <th>Удалить</th>
+            </tr>
+        </thead>
+        <tbody id="table-body">
+        </tbody>
+    </table>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
